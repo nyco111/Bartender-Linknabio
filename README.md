@@ -1,13 +1,20 @@
 # Bartender de Respeto
 
-Página de seleção de idioma para o manual Bartender de Respeto.
+Página estática de seleção de idioma para o manual Bartender de Respeto.
 
-## Executar localmente
+## Uso local
 
-Abra `index.html` no navegador ou execute `python -m http.server 8000` nesta pasta e acesse `http://localhost:8000`.
+Abra `index.html` ou execute `python -m http.server 8000` nesta pasta e acesse `http://localhost:8000`.
 
 ## GitHub Pages
 
-Em **Settings → Pages**, selecione **Deploy from a branch**, a branch principal e a pasta `/ (root)`. A página inicial é `index.html`.
+Em **Settings → Pages**, selecione **Deploy from a branch**, a branch `main` e a pasta `/ (root)`.
 
-Os botões mantêm os endereços originais das páginas em espanhol, inglês, italiano e alemão. A foto do perfil está em `assets/profile.jpg`. As fontes são carregadas pelo Google Fonts.
+## Arquivos
+
+- `index.html` contém o conteúdo, o CSS e o JavaScript compactados.
+- `assets/profile.jpg` mantém a foto original em resolução completa e serve de alternativa e imagem de compartilhamento.
+- `assets/profile-*.webp` contém versões responsivas sem perdas de compressão, geradas a partir da foto original.
+- `assets/fonts` contém as fontes locais com os caracteres usados na página e as respectivas licenças OFL.
+
+Os botões mantêm os endereços originais dos quatro idiomas. Ao adicionar caracteres fora dos conjuntos atuais das fontes, amplie os arquivos WOFF2 ou use uma fonte alternativa.
